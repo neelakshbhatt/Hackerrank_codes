@@ -24,9 +24,7 @@ long largestRectangle(vector<int> h) {
             long long current_area =( long long )h[k]*width;
             if (current_area>max){
                 max = current_area;
-            }
-            
-            
+            }    
         }
     }
     while (!s.empty()) {
